@@ -1,0 +1,130 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+backend/venv/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+*.crt
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.cache/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+pip-log.txt
+
+# Docker
+docker-compose.override.yml
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Test / caches
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+.tox/
+.hypothesis/
+
+# Databases
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# ML artifacts / experiments (keep structure, ignore contents)
+experiments/checkpoints/*
+!experiments/checkpoints/.gitkeep
+experiments/runs/*
+!experiments/runs/.gitkeep
+backend/experiments/checkpoints/*
+!backend/experiments/checkpoints/.gitkeep
+backend/experiments/runs/*
+!backend/experiments/runs/.gitkeep
+
+# Model files (add yours explicitly if needed)
+*.pth
+*.pkl
+*.onnx
+*.pt
+!backend/model_files/.gitkeep
+
+# Data files
+data/*
+!data/.gitkeep
+backend/data/*
+!backend/data/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+tmp/
+temp/
+
+# OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+wheels/
+*.egg
